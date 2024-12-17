@@ -14,9 +14,8 @@ Post consultation with customers, a few features have been added as updates to t
 1. Launch KartZone and head to the 'Orders' tab on your home screen to view the incoming orders.
 2. Click on any order you wish to edit. The order's invoice will open up, showing you the quantity ordered of a particular item.
 3. Click on the quantity to open up a box wherein you can edit the amount of the good that will be dispatched by you.
-4. Click on 'Submit' once you have entered the modified quantity.
-5. Once the quantity has been updated, 'Quantity Saved' should appear across your screen. 
-6. Press 'Back' to head back to your orders and view the updated quantity. 
+4. Click on 'Submit' once you have entered the modified quantity. Once the quantity has been updated, 'Quantity Saved' should appear across your screen. 
+5. Press 'Back' to head back to your orders and view the updated quantity. 
 
 This feature will allow you to edit orders after they have been placed. In case you are unable to deliver the requested quantity requested by your customer, you can use this feature to update them on the amount you are able to currently provide. </p>
 
@@ -28,8 +27,7 @@ This feature will allow you to edit orders after they have been placed. In case 
 1. Launch KartZone and head to 'My Distributors' section. 
 2. Click on the '+' icon on the top left side of your screen to reveal a form.
 3. Enter details of your distributor, including their name, shop ID, password, contact number, address, and GSTIN.
-4. Click on 'Submit' after you have entered these details. 
-5. Once you have submitted, 'Distributor Added' will show up on the screen and you should be able to view the distributor in your list of added distributors. 
+4. Click on 'Submit' after you have entered these details. Once you have submitted the details, 'Distributor Added' will show up on the screen and you should be able to view the distributor in your list of added distributors. 
 
 Once the distributor is added, they need to be registered in order for KartBook users to view them. You can find details for how to achieve this in the corresponding document of updates released for KartBook users. </p>
 
@@ -40,7 +38,6 @@ Once the distributor is added, they need to be registered in order for KartBook 
 <p> Every shop created on KartZone has its stock visibility set to 'On' in order to allow KartBook users to find them easily. However, with this update, you can change your stock visibility to hide your shop from KartBook users. Follow the steps below to learn how. 
 
 1. Launch KartZone and head to Settings.
-2. Click once on the blue button next to 'Show Stock' to change it to grey. 
-3. Stock visibility is now turned off.
+2. Click once on the blue button next to 'Show Stock' to change it to grey. Stock visibility is now turned off.
 
 Once the stock visibility has been turned off for your shop, the highest available quantities of items in your inventory become visible to your customers. </p>
