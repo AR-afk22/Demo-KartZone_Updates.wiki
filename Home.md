@@ -35,4 +35,8 @@ Once the distributor is added, they need to be registered in order for KartBook 
 
 <p> Every shop created on KartZone has its stock visibility set to 'On' in order to allow KartBook users to find them easily. However, with this update, you can change your stock visibility to hide your shop from KartBook users. Follow the steps below to learn how. 
 
-1. 
+1. Launch KartZone and head to Settings.
+2. Click once on the blue button next to 'Show Stock' to change it to grey. 
+3. Stock visibility is now turned off.
+
+Once the stock visibility has been turned off for your shop, the highest available quantities of items in your inventory become visible to your customers. </p>
