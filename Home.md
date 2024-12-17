@@ -4,7 +4,7 @@ Post consultation with customers, a few features have been added as updates to t
 # Table of Contents
 1. [How to Edit Your Order on KartZone](#how-to-edit-your-order-on-kartzone) 
 2. [How to Add a Distributor on KartZone](#how-to-add-a-distributor-on-kartzone)
-3. How to Turn Off Your Stock Visibility on KartZone
+3. [How to Turn Off Your Stock Visibility on KartZone](#how-to-turn-off-your-stock-visibility-on-kartzone)
 
 ## How to Edit Your Order on KartZone:
 
