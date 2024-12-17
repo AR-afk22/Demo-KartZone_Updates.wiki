@@ -6,7 +6,7 @@ Post consultation with customers, a few features have been added as updates to t
 2. [How to Add a Distributor on KartZone](#how-to-add-a-distributor-on-kartzone)
 3. [How to Turn Off Your Stock Visibility on KartZone](#how-to-turn-off-your-stock-visibility-on-kartzone)
 
-## How to Edit Your Order on KartZone:
+## How to Edit Your Order on KartZone
 
 <p> The 'Edit Order' feature allows you to keep track of an order that is partially fulfilled. In case you wish to send half the goods that have been ordered and withhold part of the order, you can use this feature. Follows the steps below to edit your existing orders on KartZone.
 
@@ -19,7 +19,7 @@ Post consultation with customers, a few features have been added as updates to t
 
 This feature will allow you to edit orders after they have been placed. In case you are unable to deliver the requested quantity requested by your customer, you can use this feature to update them on the amount you are able to currently provide. </p>
 
-## How to Add a Distributor on KartZone:
+## How to Add a Distributor on KartZone
 
 <p> This feature on KartZone is aimed at helping wholesalers add details of their distributors to the app. Follow the steps below to add a new distributor to your registered distributors. 
 
@@ -31,7 +31,7 @@ This feature will allow you to edit orders after they have been placed. In case 
 
 Once the distributor is added, they need to be registered in order for KartBook users to view them. You can find details for how to achieve this in the corresponding document of updates released for KartBook users. </p>
 
-## How to Turn Off Your Stock Visibility on KartZone:
+## How to Turn Off Your Stock Visibility on KartZone
 
 <p> Every shop created on KartZone has its stock visibility set to 'On' in order to allow KartBook users to find them easily. However, with this update, you can change your stock visibility to hide your shop from KartBook users. Follow the steps below to learn how. 
 
